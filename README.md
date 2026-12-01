@@ -1,5 +1,7 @@
 # openai-agents-kosa8
 
+**[kosa8](https://kosa8.com): Zero Trust cybersecurity infrastructure for AI agents.** Every agent sealed in its own microVM. Every action verified and recorded.
+
 Run an [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) sandbox agent's commands and file edits in a [kosa8 Cloud](https://kosa8.com) microVM sandbox instead of on your machine.
 
 `Kosa8SandboxClient` is a sandbox client for the SDK's sandbox feature. Pass it to `SandboxRunConfig(client=...)` and the runner creates, uses and cleans up a kosa8 sandbox for each run. It follows the SDK's [Build a sandbox provider](https://openai.github.io/openai-agents-python/sandbox/custom-providers/) guide and is tested against `openai-agents` 0.26.
