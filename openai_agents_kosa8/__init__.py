@@ -18,7 +18,7 @@ from ._sandbox import (
     Kosa8SandboxSessionState,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "BACKEND_ID",
