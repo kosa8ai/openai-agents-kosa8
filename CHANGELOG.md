@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 - 2026-12-09
+
+- README: Zero Trust tagline and current pricing (Starter free, no card). No code changes.
+
 ## 0.1.0
 
 - First version: `Kosa8SandboxClient`, `Kosa8SandboxClientOptions`, `Kosa8SandboxSession` and `Kosa8SandboxSessionState` for the OpenAI Agents SDK's sandbox feature (`openai-agents` 0.26).
