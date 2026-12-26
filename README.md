@@ -12,6 +12,8 @@ Run an [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) sandb
 pip install openai-agents-kosa8
 ```
 
+No key yet? Sign up at https://app.kosa8.com/signup?utm_source=openai-agents-kosa8 and pick a plan (from $1 a month, see https://kosa8.com/pricing/).
+
 Set `KOSA8_API_KEY` to a kosa8 Cloud API key (create one at [app.kosa8.com](https://app.kosa8.com), or run `kosa8 login`). Plans are at [kosa8.com/pricing](https://kosa8.com/pricing/).
 
 ## Example
